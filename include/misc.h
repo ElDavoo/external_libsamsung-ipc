@@ -36,6 +36,10 @@
 /* An event (no answer): whether the screen is on. The stock RIL of the
  * Galaxy A3 2017 sends it on every screen change */
 #define IPC_MISC_SCREEN_STATE					0x0A0F
+/* An event: a set of reasons to lower the transmit power (SAR), 32 bits; bit 0
+ * is a grip sensor being near. 0 takes them away. The stock RIL of the Galaxy
+ * Tab A 10.1 2016 LTE sends it */
+#define IPC_MISC_GRIP_STATUS					0x0A10
 
 /*
  * Values
